@@ -101,7 +101,7 @@ release = [
 dev = [
   {include-group = "release"},
   "maturin==1.16.0",
-  "odrpack==0.7.1",
+  "odrpack==0.8.0",
   "packaging==26.4",
   "pre-commit==4.7.0",
   "pytest==9.2.0",
