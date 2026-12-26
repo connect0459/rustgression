@@ -100,13 +100,13 @@ release = [
 ]
 dev = [
   {include-group = "release"},
-  "maturin==1.16.0",
-  "odrpack==0.8.0",
+  "maturin==1.17.0",
+  "odrpack==0.10.0",
   "packaging==26.4",
   "pre-commit==4.7.0",
   "pytest==9.2.0",
   "pytest-cov==7.1.0",
-  "ruff==0.17.7",
+  "ruff==0.17.8",
   "scikit-learn>=1.0.0",
   "scipy>=1.15.2",
   "setuptools==84.2.1",
